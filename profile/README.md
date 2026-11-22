@@ -8,11 +8,13 @@
 
 The parts of Core0 that let you check our claims without taking them on trust:
 
-| Repository | What it is | Status |
+| Repository | What it is | Latest |
 | --- | --- | --- |
-| verify-audit | Verifier for Core0's hash-chained audit log, the encrypted copy and the anchor mails | coming |
-| licence verification | How Core0 checks its licence: an ECDSA P-256 signature against a public key, with no network call | coming |
-| installers and network rules | The install scripts and the firewall rules they apply | coming |
+| [verify-audit](https://github.com/obsydia-tech/verify-audit) | Verifier for Core0's hash-chained audit log, the encrypted copy and the anchor mails | v1.0.0 |
+| [verify-license](https://github.com/obsydia-tech/verify-license) | How Core0 checks its licence: an ECDSA P-256 signature against a public key, with no network call | v1.0.0 |
+| [core0-install](https://github.com/obsydia-tech/core0-install) | The install scripts served from obsydia.tech and the firewall rules Core0 puts on every node, by tier and role | v1.5.3 |
+
+Planned: the Core0 agent, and release verification with an SBOM once binaries are signed.
 
 The core services stay closed for now. Their source is available to auditors on request.
 
