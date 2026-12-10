@@ -16,8 +16,9 @@ The parts of Core0 that let you check our claims without taking them on trust:
 | [verify-license](https://github.com/obsydia-tech/verify-license) | How Core0 checks its licence: two signatures, ECDSA P-384 and ML-DSA-65, against a public key, with no network call | v2.0.0 |
 | [core0-install](https://github.com/obsydia-tech/core0-install) | The install scripts served from obsydia.tech and the firewall rules Core0 puts on every node, by tier and role | v1.6.0 |
 
-Planned: the Core0 agent, a tool to check release signatures yourself (every release is signed with ECDSA P-384 and ML-DSA-65), and an SBOM per release.
+Every Core0 release is signed with ECDSA P-384 and ML-DSA-65, and the connector installs only releases whose signatures verify.
 
+Planned: a public tool to check release signatures yourself, the Core0 agent, and an SBOM per release.
 The core services stay closed for now. Their source is available to auditors on request.
 
 ## Read first
